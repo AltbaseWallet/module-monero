@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "component": "altbase-monero-wallet",
+  "version": "0.1.7",
+  "source": "cleanroom",
+  "language": "C++17",
+  "walletOperations": [
+    "derive-identity",
+    "scan",
+    "balance",
+    "history",
+    "send"
+  ],
+  "localState": {
+    "encryption": "aes-256-gcm",
+    "schema": 3,
+    "resumeOverlapBlocks": 20
+  },
+  "excluded": [
+    "node",
+    "wallet-rpc",
+    "command-line-tools",
+    "mining",
+    "hardware-wallets",
+    "multisig"
+  ]
+}

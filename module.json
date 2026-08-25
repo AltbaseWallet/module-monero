@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "monero",
+  "displayName": "Monero",
+  "version": "0.1.7",
+  "kind": "privacy",
+  "frontend": "frontend/index.ts",
+  "nativeWallet": true,
+  "nativeNode": false,
+  "platforms": [
+    "windows-x64",
+    "linux-x64",
+    "macos-universal"
+  ],
+  "generatedBinaries": true,
+  "nativeLibrary": {
+    "component": "altbase_monero_wallet",
+    "version": "0.1.7",
+    "destination": "resources/native-core"
+  }
+}

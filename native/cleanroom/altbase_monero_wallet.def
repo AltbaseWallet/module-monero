@@ -1,0 +1,4 @@
+LIBRARY altbase_monero_wallet
+EXPORTS
+  altbase_monero_wallet_request
+  altbase_monero_wallet_free

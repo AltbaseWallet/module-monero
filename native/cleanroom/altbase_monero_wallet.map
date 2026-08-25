@@ -1,0 +1,7 @@
+ALTBASE_MONERO_1.0 {
+  global:
+    altbase_monero_wallet_free;
+    altbase_monero_wallet_request;
+  local:
+    *;
+};
