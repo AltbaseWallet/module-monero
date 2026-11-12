@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "abiVersion": 1,
+  "id": "monero",
+  "name": "Monero",
+  "ticker": "XMR",
+  "version": "0.1.9",
+  "kind": "privacy",
+  "networkId": "monero-mainnet",
+  "decimals": 12,
+  "capabilities": [],
+  "runtime": {
+    "type": "legacy"
+  },
+  "nativeRoute": "monero-wallet",
+  "coin": {
+    "id": "monero",
+    "name": "Monero",
+    "ticker": "XMR",
+    "networkId": "monero-mainnet",
+    "supportsMemo": false,
+    "satsPerCoin": 1000000000000,
+    "walletEngine": "monero-light"
+  },
+  "icon": "icon.png"
+}
