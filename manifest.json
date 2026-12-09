@@ -4,7 +4,7 @@
   "id": "monero",
   "name": "Monero",
   "ticker": "XMR",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "kind": "privacy",
   "networkId": "monero-mainnet",
   "decimals": 12,

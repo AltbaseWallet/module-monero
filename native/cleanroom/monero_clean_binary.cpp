@@ -317,7 +317,9 @@ ParsedPrefix parse_transaction_blob(std::string_view blob) {
     transaction.outputs.push_back(output);
   }
 
-  const auto extra_size = checked_count(reader, "transaction extra byte");
+  // This is a byte length within the transaction blob. Valid mainnet
+  // transactions can exceed the element-count limit used for vectors.
+  const auto extra_size = reader.varint();
   if (extra_size > reader.remaining()) throw std::runtime_error("transaction extra is truncated");
   const auto extra = reader.bytes(static_cast<std::size_t>(extra_size));
   transaction.extra.assign(extra.begin(), extra.end());

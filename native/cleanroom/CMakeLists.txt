@@ -29,6 +29,10 @@ set_target_properties(altbase_monero_wallet PROPERTIES
 
 if(WIN32)
   enable_language(RC)
+  set(ALTBASE_MONERO_NET_CORE "" CACHE FILEPATH "Windows Altbase networking library")
+  if(NOT EXISTS "${ALTBASE_MONERO_NET_CORE}")
+    message(FATAL_ERROR "Set ALTBASE_MONERO_NET_CORE to the staged Windows networking library")
+  endif()
   target_sources(altbase_monero_wallet PRIVATE
     altbase_monero_wallet.def
     altbase_monero_wallet.rc
@@ -37,11 +41,12 @@ if(WIN32)
     -static-libgcc
     -static-libstdc++
     -Wl,--gc-sections
+    -Wl,--strip-debug
     -Wl,-Bstatic
     -lwinpthread
     -Wl,-Bdynamic
   )
-  target_link_libraries(altbase_monero_wallet PRIVATE bcrypt)
+  target_link_libraries(altbase_monero_wallet PRIVATE "${ALTBASE_MONERO_NET_CORE}" bcrypt)
   set_target_properties(altbase_monero_wallet PROPERTIES SUFFIX ".dll")
 elseif(APPLE)
   target_link_options(altbase_monero_wallet PRIVATE

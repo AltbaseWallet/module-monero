@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "monero",
   "displayName": "Monero",
-  "version": "0.1.7",
+  "version": "0.1.10",
   "kind": "privacy",
   "frontend": "frontend/index.ts",
   "nativeWallet": true,
